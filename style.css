@@ -38,3 +38,25 @@ h2{font-size:18px;margin:0 0 6px;font-weight:600}
 .contact p{color:#d7cdbf}
 .contact a{color:#fff;font-weight:600}
 footer{color:var(--soft);font-size:13.5px;padding:26px 0 40px}
+@font-face{font-family:"Caveat";font-weight:400 700;font-display:swap;src:url(fonts/caveat-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC}
+@font-face{font-family:"Caveat";font-weight:400 700;font-display:swap;src:url(fonts/caveat-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F}
+.tiles{height:150px;margin-bottom:-150px;background:
+  linear-gradient(#a9774a,#a9774a) bottom/100% 16px no-repeat,
+  repeating-linear-gradient(90deg,transparent 0 46px,#3b5a4f 46px 48px),
+  repeating-linear-gradient(0deg,transparent 0 22px,#3b5a4f 22px 24px),#2e4a40;
+  box-shadow:0 6px 0 rgba(60,35,15,.18)}
+@media (prefers-color-scheme:dark){.tiles{background-color:#1f2f29}}
+header{position:relative;padding-top:24px}
+header .brand{color:#fbf6ee}
+header nav{margin-top:40px}
+.hero{padding-top:26px}
+.chalk{font-family:"Caveat",cursive;font-size:30px;color:var(--cherry);margin:-12px 0 10px;transform:none}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;margin:30px -20px 0;padding:6px 20px 18px;scrollbar-width:none}
+.shots::-webkit-scrollbar{display:none}
+.shots figure{margin:0;flex:0 0 200px;scroll-snap-align:center;text-align:center}
+.shots img{width:100%;height:auto;display:block;border-radius:26px;border:6px solid #2a2624;box-shadow:0 14px 28px -14px rgba(40,25,10,.55)}
+.shots figcaption{font-family:"Caveat",cursive;font-size:22px;color:var(--soft);margin-top:6px}
+.tiles{height:112px;margin-bottom:-112px}
+header nav{margin-top:50px}
+footer a{display:inline-block;padding:12px 0}
+@media (min-width:700px){.shots figure{flex-basis:calc((100% - 28px)/3)}}
