@@ -3,48 +3,53 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Brewday</title>
-<meta name="description" content="Brewday ist ein Kaffeetagebuch fürs iPhone. Für Espresso und Filter, mit deinen Bohnen, Rezepten und jedem Bezug.">
-<meta name="theme-color" content="#f5f2ed" media="(prefers-color-scheme: light)">
-<meta name="theme-color" content="#1d1814" media="(prefers-color-scheme: dark)">
+<title>Brewday – Kaffeetagebuch für zu Hause</title>
+<meta name="description" content="Brewday ist ein Kaffeetagebuch fürs iPhone: Bohnen mit Röstdatum und Ruhezeit, Tipps zum Mahlgrad, Timer und Waage beim Brühen.">
+<meta property="og:title" content="Brewday">
+<meta property="og:description" content="Brewday ist ein Kaffeetagebuch fürs iPhone: Bohnen mit Röstdatum und Ruhezeit, Tipps zum Mahlgrad, Timer und Waage beim Brühen.">
+<meta property="og:image" content="https://brewday-app.github.io/bilder/theke.webp">
+<meta name="theme-color" content="#2e4a40">
+<link rel="alternate" hreflang="de" href="https://brewday-app.github.io/">
+<link rel="alternate" hreflang="en" href="https://brewday-app.github.io/en/">
 <link rel="icon" href="icon.png">
 <link rel="apple-touch-icon" href="icon.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="tiles" aria-hidden="true"></div>
-<div class="wrap">
-<header>
+<header class="wall stage">
+<div class="wrap top">
 <a class="brand" href="index.html"><img src="icon.png" alt="">Brewday</a>
 <nav>
 <a href="index.html" aria-current="page">Start</a>
 <a href="support.html">Hilfe</a>
 <a href="datenschutz.html">Datenschutz</a>
 </nav>
-</header>
-<main>
-<section class="hero">
-<img src="icon.png" alt="Brewday-Symbol">
+<div class="sprache" role="group" aria-label="Sprache"><span aria-current="true">DE</span><a href="en/index.html" lang="en" hreflang="en">EN</a></div>
+</div>
+<div class="wrap grid">
+<div class="say">
 <h1>Brewday</h1>
-<p class="lead">Leidenschaft nicht nur beim Zubereiten, sondern auch beim Nachverfolgen und Eintragen. Eine App für alle, die Kaffee so sehr lieben wie ich.</p>
 <p class="chalk">Enjoy!</p>
-<p class="soon">Bald im App Store</p>
+<p class="lead">Leidenschaft nicht nur beim Zubereiten, sondern auch beim Nachverfolgen und Eintragen. Eine App für alle, die Kaffee so sehr lieben wie ich.</p>
+<span class="soon"><i></i>Bald im App Store</span>
+</div>
+<div class="screen"><img src="bilder/theke.webp" alt="Startseite von Brewday: gemalte Kaffeebar, darunter die Karten für Espresso und Filter" width="1000" height="1329"></div>
+</div>
+</header>
+<main class="wrap">
+<h2 class="sec-h">Für deine Bar zu Hause<small>und alles, was dazugehört</small></h2>
+<section class="bento">
+<div class="tile w2"><div class="txt"><h3>Feiner oder gröber?</h3><p>Lief der letzte Shot zu schnell, stellt Brewday den Mahlgrad beim nächsten Mal schon feiner ein und sagt dir, warum. Willst du lieber beim alten Wert bleiben, reicht ein Tipp.</p></div><div class="pic"><img src="bilder/mahlgrad.webp" alt="Hinweis «Zu schnell, feiner: 1,8» über der Dosis von 18 Gramm" loading="lazy" width="900" height="493"></div></div>
+<div class="tile "><div class="txt"><h3>Jede Bohne mit Steckbrief</h3><p>Land, Region, Sorte, Aufbereitung, Röstdatum. Dazu ein Balken, der zeigt, ob die Bohne noch ruht oder gerade am besten ist.</p></div><div class="pic"><img src="bilder/steckbrief.webp" alt="Steckbrief einer Bohne aus Brasilien mit Ruhezeit-Balken" loading="lazy" width="700" height="494"></div></div>
+<div class="tile "><div class="txt"><h3>Jede Tasse notiert</h3><p>Dosis, Menge, Zeit, Mahlgrad und eine Note. Nach ein paar Wochen weißt du ziemlich genau, was dir schmeckt.</p></div><div class="pic"><img src="bilder/liste.webp" alt="Liste der Bezüge von heute und gestern mit Noten" loading="lazy" width="700" height="538"></div></div>
+<div class="tile "><div class="txt"><h3>Dein Regal</h3><p>Was offen ist, was ruht, was im Gefrierfach liegt. Neue Packung fotografieren, Name und Röster trägt Brewday ein.</p></div><div class="pic"><img src="bilder/regal.webp" alt="Drei Kaffeepackungen auf einem Holzregal" loading="lazy" width="700" height="371"></div></div>
+<div class="tile green"><div class="txt"><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="11" width="18" height="8" rx="2.5"/><path d="M8 15h3"/><path d="M7 11c0-3 2.2-5 5-5s5 2 5 5"/></svg></span><h3>Waage dabei</h3><p>Eine Acaia verbindest du per Bluetooth, dann laufen Gewicht und Brühkurve live mit. Andere Waagen klappen auch.</p></div></div>
+<div class="tile w2"><div class="txt"><h3>Dein Kaffeejahr in Zahlen</h3><p>Tassen pro Woche, Espresso und Filter getrennt, und was dich eine Tasse im Schnitt kostet.</p></div><div class="pic"><img src="bilder/chart.webp" alt="Balken mit Tassen pro Woche, rot Espresso, grün Filter" loading="lazy" width="900" height="521"></div></div>
+<div class="tile red"><div class="txt"><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="13.5" r="7.5"/><path d="M12 13.5V9.5"/><path d="M9.5 2.5h5"/></svg></span><h3>Timer im Sperrbildschirm</h3><p>Handy weglegen, der Timer läuft weiter. Auf dem Home-Bildschirm zeigt ein Widget, was du heute schon getrunken hast.</p></div></div>
+<div class="tile plain w3"><div class="txt"><span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="#8a5d36" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8.5 12 4l8 4.5v7L12 20l-8-4.5z"/><path d="M4 8.5 12 13l8-4.5M12 13v7"/></svg></span><h3>Umziehen ohne Abtippen</h3><p>Kommst du von einer anderen Kaffee-App, nimmst du Bohnen und Bezüge per Datei mit. Brewday legt außerdem jeden Tag eine Sicherung in «Dateien» ab, und als Tabelle exportieren geht auch.</p></div></div>
 </section>
-<div class="shots" aria-label="Bildschirmfotos">
-<figure><img src="bilder/theke.jpg" alt="Startseite: deine Theke mit Espresso- und Filter-Karte und dem Bohnen-Regal" loading="lazy" width="600" height="1304"></figure>
-<figure><img src="bilder/bezuege.jpg" alt="Liste der Bezüge mit Espresso und Filter und ihren Noten" loading="lazy" width="600" height="1304"></figure>
-<figure><img src="bilder/mahlgrad.jpg" alt="Brühen-Blatt mit dem besten Bezug und dem gemerkten Mahlgrad" loading="lazy" width="600" height="1304"></figure>
-<figure><img src="bilder/waage.jpg" alt="Laufender Espresso mit verbundener Waage und Brühkurve" loading="lazy" width="600" height="1304"></figure>
-<figure><img src="bilder/regal.jpg" alt="Bohnen auf Holzregalen mit Ruhezeit und Vorrat" loading="lazy" width="600" height="1304"></figure>
-</div>
-<div class="grid">
-<div class="card"><h2>Deine Theke</h2><p>App auf und du siehst, was heute in die Mühle kommt. Jede Bohne mit Röstdatum und Ruhezeit, und ab wann sie so weit ist. Eine neue Packung fotografierst du einfach, Brewday füllt Name und Röster vor.</p></div>
-<div class="card"><h2>Brühen</h2><p>Dosis einstellen, Rezept wählen, los. Der Timer läuft auch auf dem Sperrbildschirm weiter. Eine Acaia-Waage verbindest du per Bluetooth, weitere Waagen sind neu dabei.</p></div>
-<div class="card"><h2>Der Mahlgrad</h2><p>Brewday weiß noch, was bei welcher Bohne und Mühle gepasst hat. Und sagt dir beim nächsten Mal, ob du feiner oder gröber mahlen solltest.</p></div>
-<div class="card"><h2>Deine Einträge</h2><p>Jeden Tag eine Sicherung in «Dateien», Export als Tabelle. Wer von einer anderen Kaffee-App kommt, nimmt seine Bohnen und Bezüge mit.</p></div>
-</div>
+<section class="contact wall"><img class="cup" src="icon.png" alt=""><div><h2>Fragen oder Wünsche?</h2><p>Schreib mir an <a href="mailto:chasinkev@proton.me">chasinkev@proton.me</a>. Ich lese alles selbst.</p></div></section>
 </main>
-<footer>Brewday · Kaffeetagebuch für zu Hause · <a href="mailto:chasinkev@proton.me">chasinkev@proton.me</a></footer>
-</div>
+<footer>Brewday · Kaffeetagebuch für zu Hause · <a href="support.html">Hilfe</a> · <a href="datenschutz.html">Datenschutz</a> · <a href="mailto:chasinkev@proton.me">chasinkev@proton.me</a></footer>
 </body>
 </html>
