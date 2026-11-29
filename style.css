@@ -5,13 +5,13 @@
 :root{
   color-scheme:light dark;
   --bg:#efe9e1;--app:#f6f2ec;--card:#fffdfa;--ink:#2a2624;--soft:#756d66;--line:#e4dbcf;
-  --tile:#2e4a40;--grout:#3b5a4f;--wood:#a9774a;--wood2:#8a5d36;--cream:#f3ead9;
+  --tile:#24533a;--grout:#376a4c;--wood:#a9774a;--wood2:#8a5d36;--cream:#f3ead9;
   --cherry:#b3243a;--cherry2:#8a1a2c;--green2:#22402f;
   --shadow:0 24px 50px -26px rgba(90,58,30,.5),0 2px 6px -2px rgba(90,58,30,.12);
   --f:"Outfit",system-ui,-apple-system,sans-serif;--chalk:"Caveat",cursive;
 }
 @media (prefers-color-scheme:dark){
-  :root{--bg:#1a1511;--card:#28211b;--ink:#f2e8da;--soft:#b2a493;--line:#3b3129;--tile:#22362e;--grout:#2e463c;--cherry:#e07384;--shadow:0 24px 50px -26px rgba(0,0,0,.7)}
+  :root{--bg:#1a1511;--card:#28211b;--ink:#f2e8da;--soft:#b2a493;--line:#3b3129;--tile:#1b3d2b;--grout:#2b4f3a;--cherry:#e07384;--shadow:0 24px 50px -26px rgba(0,0,0,.7)}
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;background:var(--bg)}
@@ -21,9 +21,10 @@ img{max-width:100%;height:auto;display:block}
 .wrap{max-width:1040px;margin:0 auto;padding:0 20px}
 
 /* Kachelwand wie im Kopf der App: Fliesen, warmes Lampenlicht, Holzkante */
-.wall{position:relative;background:radial-gradient(38% 60% at 72% 0%,rgba(255,214,150,.26),transparent 70%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2296%22%20height%3D%2248%22%3E%3Crect%20width%3D%2296%22%20height%3D%2248%22%20fill%3D%22%233d5d51%22/%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%232e4a40%22/%3E%3Crect%20x%3D%223%22%20y%3D%222.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2249%22%20y%3D%221%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%232e4a40%22/%3E%3Crect%20x%3D%2251%22%20y%3D%222.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%22-23%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%232e4a40%22/%3E%3Crect%20x%3D%22-21%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%232e4a40%22/%3E%3Crect%20x%3D%2227%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2273%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%232e4a40%22/%3E%3Crect%20x%3D%2275%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3C/svg%3E") 0 0/96px 48px,#2e4a40}
-@media (prefers-color-scheme:dark){.wall{background:radial-gradient(38% 60% at 72% 0%,rgba(255,214,150,.16),transparent 70%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2296%22%20height%3D%2248%22%3E%3Crect%20width%3D%2296%22%20height%3D%2248%22%20fill%3D%22%232c443a%22/%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%2322362e%22/%3E%3Crect%20x%3D%223%22%20y%3D%222.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2249%22%20y%3D%221%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%2322362e%22/%3E%3Crect%20x%3D%2251%22%20y%3D%222.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%22-23%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%2322362e%22/%3E%3Crect%20x%3D%22-21%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%2322362e%22/%3E%3Crect%20x%3D%2227%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2273%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%2322362e%22/%3E%3Crect%20x%3D%2275%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3C/svg%3E") 0 0/96px 48px,#22362e}}
-.wall::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:linear-gradient(var(--wood),var(--wood2));box-shadow:0 8px 18px -8px rgba(60,35,15,.45)}
+.wall{position:relative;background:radial-gradient(38% 60% at 72% 0%,rgba(255,214,150,.26),transparent 70%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2296%22%20height%3D%2248%22%3E%3Crect%20width%3D%2296%22%20height%3D%2248%22%20fill%3D%22%23376a4c%22/%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%2324533a%22/%3E%3Crect%20x%3D%223%22%20y%3D%222.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2249%22%20y%3D%221%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%2324533a%22/%3E%3Crect%20x%3D%2251%22%20y%3D%222.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%22-23%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%2324533a%22/%3E%3Crect%20x%3D%22-21%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%2324533a%22/%3E%3Crect%20x%3D%2227%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2273%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%2324533a%22/%3E%3Crect%20x%3D%2275%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3C/svg%3E") 0 0/96px 48px,#24533a}
+@media (prefers-color-scheme:dark){.wall{background:radial-gradient(38% 60% at 72% 0%,rgba(255,214,150,.16),transparent 70%),url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%2296%22%20height%3D%2248%22%3E%3Crect%20width%3D%2296%22%20height%3D%2248%22%20fill%3D%22%232b4f3a%22/%3E%3Crect%20x%3D%221%22%20y%3D%221%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%231b3d2b%22/%3E%3Crect%20x%3D%223%22%20y%3D%222.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2249%22%20y%3D%221%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%231b3d2b%22/%3E%3Crect%20x%3D%2251%22%20y%3D%222.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%22-23%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%231b3d2b%22/%3E%3Crect%20x%3D%22-21%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2225%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%231b3d2b%22/%3E%3Crect%20x%3D%2227%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3Crect%20x%3D%2273%22%20y%3D%2225%22%20width%3D%2246%22%20height%3D%2222%22%20rx%3D%222.5%22%20fill%3D%22%231b3d2b%22/%3E%3Crect%20x%3D%2275%22%20y%3D%2226.5%22%20width%3D%2242%22%20height%3D%227%22%20rx%3D%222%22%20fill%3D%22%23fff%22%20opacity%3D%22.09%22/%3E%3C/svg%3E") 0 0/96px 48px,#1b3d2b}}
+/* Theke wie auf den Fotos: Marmorkante, darunter Eiche mit Rillen */
+.wall::after{content:"";position:absolute;left:0;right:0;bottom:0;height:22px;background:linear-gradient(#f4ece3,#e3d6c8) top/100% 6px no-repeat,linear-gradient(rgba(60,35,15,.25),transparent 5px) 0 6px/100% 6px no-repeat,repeating-linear-gradient(90deg,#c99560 0 6px,#ad7845 6px 8px,#dcae78 8px 11px) 0 6px/100% 16px no-repeat;box-shadow:0 8px 18px -8px rgba(60,35,15,.45)}
 .top{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding-top:22px;padding-bottom:22px}
 .brand{display:inline-flex;align-items:center;gap:12px;color:#fbf6ee;text-decoration:none;font-weight:600;font-size:19px}
 .brand img{width:40px;height:40px;border-radius:10px;box-shadow:0 4px 12px -4px rgba(20,12,5,.5)}
@@ -56,16 +57,18 @@ nav a[aria-current]{background:#fffdfa;color:#2a2624}
 .w2{grid-column:span 2}
 .w3{grid-column:1/-1}
 @media (min-width:901px){
-  .tile.w2{flex-direction:row;align-items:stretch}
-  .tile.w2 .txt{flex:0 0 38%;padding:28px 10px 28px 28px}
-  .tile.w2 .pic{flex:1;margin:0;padding:28px 24px 0 10px;display:flex;align-items:flex-end}
-  .tile.w2 .pic img{max-height:330px;width:auto;max-width:100%;margin:0 auto}
+  .tile.w2,.tile.w3{flex-direction:row;align-items:stretch}
+  .tile.w2 .txt,.tile.w3 .txt{flex:0 0 38%;padding:28px 10px 28px 28px}
+  .tile.w2 .pic,.tile.w3 .pic{flex:1;margin:0;padding:28px 24px 0 10px;display:flex;align-items:flex-end}
+  .tile.w2 .pic img,.tile.w3 .pic img{max-height:330px;width:auto;max-width:100%;margin:0 auto}
 }
 .h2{grid-row:span 2}
 .tile.red{background:linear-gradient(150deg,#c42f46,var(--cherry2));color:#fff;border:0}
 .tile.green{background:linear-gradient(150deg,#3a6652,var(--green2));color:#fff;border:0}
 .tile.red p,.tile.green p{color:rgba(255,255,255,.86)}
-.tile.red .txt,.tile.green .txt{padding:26px 26px 28px;height:100%;display:flex;flex-direction:column}
+.tile.red .txt,.tile.green .txt{padding:26px 26px 20px;display:flex;flex-direction:column}
+/* Kopf-Fotos aus der App in den farbigen Kacheln */
+.pic.foto img{-webkit-mask-image:linear-gradient(transparent,#000 18%,#000 80%,transparent);mask-image:linear-gradient(transparent,#000 18%,#000 80%,transparent);border-radius:0}
 .badge{width:46px;height:46px;border-radius:14px;background:rgba(255,255,255,.16);display:grid;place-items:center;margin-bottom:16px}
 .tile.plain .txt{padding:26px 26px 28px}
 .tile.plain .badge{background:#efe4d4}
